@@ -1,0 +1,14 @@
+/archive/
+/diagnostics/
+/history/
+/releases/
+/tools/
+*.op
+*.zip
+*.log
+*.csv
+*.bak
+*.tmp
+*.gbx
+*.GBX
+.env*
